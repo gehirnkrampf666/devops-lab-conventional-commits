@@ -20,10 +20,10 @@ types='feat|fix|docs|style|refactor|perf|test|build|ci|chore|revert'   # done fo
 
 # TODO 1: the optional scope, like (api) or (stats): an opening bracket, at least one lowercase
 #         letter, digit or dash, a closing bracket. Brackets must be written \( and \) in a regex.
-scope='TODO'
+scope='\([a-z0-9-]+\)'
 
 # TODO 2: the subject after ": ": between 3 and 72 characters of anything.
-subject='TODO'
+subject=.{3,72}
 
 # The whole line: start, a type, an optional scope, an optional !, a colon, ONE space, the subject, end.
 re="^($types)($scope)?!?: $subject\$"

@@ -29,10 +29,14 @@ echo
 #         Look at the Features line below and add the ! in the right place.
 # section "BREAKING CHANGES" 'TODO'
 
+
+section "BREAKING CHANGES" '^[a-z]+(\([a-z0-9-]+\))?!: '
+
 # Example (done for you): feat, an optional scope, then ": " (no !, so breaking features are not listed twice).
 section "Features" '^feat(\([a-z0-9-]+\))?: '
 
 # TODO 2: Bug Fixes: like Features, but for fix.
+section "Features" '^fix(\([a-z0-9-]+\))?: '
 # section "Bug Fixes" 'TODO'
 
 # docs, chore, wip and unstructured messages match none of the regexes above, so they are left out.
